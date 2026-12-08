@@ -1,5 +1,10 @@
 # Semialgebraic
 
+> **Archived — moved to [svaiter/SVaiterLib](https://github.com/svaiter/SVaiterLib).**
+> This library is now `SVaiterLib/Semialgebraic` there (namespace `Semialgebraic` unchanged), and the interface
+> theorems for A1–A3 are the proofs of the assumed results `SVaiterLib.Assumed.TarskiSeidenberg`,
+> `.FinitenessTheorem` and `.PolynomialGrowth`. This repository is kept read-only so that pinned commits keep working.
+
 Semialgebraic is a Lean 4 library for real semialgebraic geometry. It formalizes the
 finiteness theorem for open and closed semialgebraic sets, a weighted Łojasiewicz
 inequality, and polynomial growth bounds. The statements use
